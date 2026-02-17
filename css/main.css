@@ -1,0 +1,45 @@
+body {
+  background: linear-gradient(to right, #007db2, #6099ac, #48bdb2);
+}
+
+.carrucel {
+  color: #ffffff;
+}
+.carrucel span {
+  color: #94E1A2;
+}
+
+.card img {
+  height: 35vh;
+  margin: 2px;
+}
+
+.modal-body img {
+  height: 45vh;
+  margin: 2px;
+}
+
+.menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 11vh;
+}
+.menu .menu_enlaces {
+  display: block;
+  gap: 15px;
+}
+.menu .menu_enlaces .nav-link {
+  color: #ffffff;
+}
+.menu .menu_icons {
+  gap: 15px;
+}
+
+.subtitle {
+  display: flex;
+}
+
+.active {
+  border-left: solid 2px #00d2ff;
+}/*# sourceMappingURL=main.css.map */

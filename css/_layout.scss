@@ -1,0 +1,52 @@
+body{
+    // background-color: $bg_color;
+    background: $degradado;
+}
+
+.carrucel{
+    color: $color_font;
+    span{
+        color: $color_font_green;
+    }
+}
+.card{
+    
+    img{
+        height: 35vh;
+        margin: $margin;
+    }
+}
+
+.modal-body{
+    img{
+        height: 45vh;
+        margin: $margin;
+    }
+}
+
+
+.menu{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 11vh;
+    
+    .menu_enlaces{
+        display: block;
+        gap: $espacios;
+        .nav-link{
+            color: $color_font;
+        }
+    }
+    .menu_icons{
+        gap: $espacios;
+    }
+}
+.subtitle{
+    display: flex;
+}
+.active{
+        border-left: solid 2px #00d2ff;
+}
+
+
